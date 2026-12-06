@@ -1,16 +1,16 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "A terminal multiplexer in Rust — split panes and tabs in one terminal window",
   "homepage": "https://github.com/gohyuhan/koshi",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/gohyuhan/koshi/releases/download/v0.6.0/koshi-v0.6.0-windows-amd64.zip",
-      "hash": "e802d7f1f1743a811ed15705b4dd9f51ef83d919acb02fe6deed196a2698cc5c"
+      "url": "https://github.com/gohyuhan/koshi/releases/download/v0.7.0/koshi-v0.7.0-windows-amd64.zip",
+      "hash": "65755d49b0ceb8b7a206301b555995ede0c3abc1bd08ae8944a25bacf5b75c3c"
     },
     "arm64": {
-      "url": "https://github.com/gohyuhan/koshi/releases/download/v0.6.0/koshi-v0.6.0-windows-arm64.zip",
-      "hash": "a21263ab6fd24e3600ac50508cc3a073de9571237cfd9e1aba24b61e680d7faf"
+      "url": "https://github.com/gohyuhan/koshi/releases/download/v0.7.0/koshi-v0.7.0-windows-arm64.zip",
+      "hash": "b2a82370190d1a5b9317d313c914222c0aef4368fa5632c5cb48ef0e14e83f69"
     }
   },
   "bin": "koshi.exe",
